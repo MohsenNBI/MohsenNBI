@@ -1,14 +1,15 @@
-<p align="center">DESIGN / DEVELOPMENT</p>
-<h1 align="center">Ideas, made useful.</h1>
-<p align="center">Visual identities · Digital content · Practical desktop tools</p>
+![Visual design and software: visual identity, digital content and desktop tools](./profile-banner.png)
 
----
+**Thoughtful visuals. Practical tools.**
+
+Creating visual identities and digital content, and building practical desktop software.
 
 ### Focus
 
-| VISUAL | SOFTWARE |
+| 01 / Visual design | 02 / Software |
 | :--- | :--- |
-| Visual identities & digital content | Practical desktop tools |
+| Visual identities and digital content | Practical desktop tools |
 
 ### Selected projects
-ClipRewind · MechKeys — explore the pinned repositories below.
+
+[MechKeys](https://github.com/MohsenNBI/MechKeys) · [ClipRewind](https://github.com/MohsenNBI/ClipRewind)
